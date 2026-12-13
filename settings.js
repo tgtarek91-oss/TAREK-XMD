@@ -20,7 +20,7 @@ global.listv = ['•','●','■','✿','▲','➩','➢','➣','➤','✦','✧
 
 global.tempatDB = process.env.MONGODB_URI || 'database.json';
 global.tempatStore = process.env.MONGODB_URI || 'baileys_store.json';
-global.timezone = process.env.TIME_ZONE || 'UTC'
+global.timezone = process.env.TIME_ZONE || 'Asia/Dhaka'
 global.pairing_code = process.env.PAIRING_CODE !== 'true';
 global.number_bot = process.env.BOT_NUMBER || '880153323296';
 
