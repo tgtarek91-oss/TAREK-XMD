@@ -41,8 +41,8 @@ global.money = {
 	vip: 10000000
 }
 global.fake = {
-	anonim: 'https://telegra.ph/file/95670d63378f7f4210f03.png',
-	thumbnailUrl: 'https://telegra.ph/file/fe4843a1261fc414542c4.jpg',
+	anonim: 'https://t.me/+nwDVQ0ufMso1ZDk1',
+	thumbnailUrl: 'https://chat.whatsapp.com/BdnxhLTLuN9Da8tnmMrlKP?s=cl&p=a&iam=2',
 	thumbnail: fs.readFileSync('./src/media/global.png'),
 	docs: fs.readFileSync('./src/media/fake.pdf'),
 	listfakedocs: ['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet','application/vnd.openxmlformats-officedocument.presentationml.presentation','application/vnd.openxmlformats-officedocument.wordprocessingml.document','application/pdf'],
